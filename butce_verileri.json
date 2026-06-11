@@ -1,0 +1,38 @@
+[
+    {
+        "tarih": "2026-06-11",
+        "tur": "Gelir",
+        "kategori": "Maas",
+        "miktar": 45000.0
+    },
+    {
+        "tarih": "2026-06-11",
+        "tur": "Gider",
+        "kategori": "Market",
+        "miktar": 10000.0
+    },
+    {
+        "tarih": "2026-06-11",
+        "tur": "Gider",
+        "kategori": "Kira",
+        "miktar": 10000.0
+    },
+    {
+        "tarih": "2026-06-11",
+        "tur": "Gider",
+        "kategori": "Eglence",
+        "miktar": 1000.0
+    },
+    {
+        "tarih": "2026-06-11",
+        "tur": "Gider",
+        "kategori": "Fatura",
+        "miktar": 3000.0
+    },
+    {
+        "tarih": "2026-06-11",
+        "tur": "Gider",
+        "kategori": "Fatura",
+        "miktar": 12000.0
+    }
+]
